@@ -35,8 +35,6 @@
 | **CloudOps Central** | Role-based DevOps command center with 3-layer RBAC, AWS SSM integration, GitHub webhook verification, and real-time WebSocket gateways | NestJS · React · MongoDB · AWS SSM |
 | **Internship Management Platform** | Full-stack platform with public application flow, tiered fee structure, payment integration, and an admin dashboard for lifecycle management | React · Vite · NestJS · MongoDB · Instamojo |
 
-*(Update the links below once repos are public — replace `your-username` with your actual GitHub handle for each repo)*
-
 ---
 
 ### 💻 Tech Stack
